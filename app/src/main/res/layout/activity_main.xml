@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lei de Ohm"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1E88E5"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A Lei de Ohm relaciona tensão (V), corrente (I) e resistência (R). Selecione qual grandeza deseja calcular e informe os demais valores."
+            android:layout_marginTop="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgEscolha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/rbV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calcular Tensão (V)"
+                android:checked="true"/>
+
+            <RadioButton
+                android:id="@+id/rbI"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calcular Corrente (I)"/>
+
+            <RadioButton
+                android:id="@+id/rbR"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calcular Resistência (R)"/>
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/txtFormula"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fórmula: V = R × I"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#1E88E5"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edtV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tensão (V)"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edtI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Corrente (A)"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/edtR"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Resistência (Ω)"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calcular"
+            android:backgroundTint="#1E88E5"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/txtResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resultado:"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/txtCalculo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
